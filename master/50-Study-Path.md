@@ -1,10 +1,10 @@
 ---
 document_id: "university_computer_graphics_en:lernweg"
 series_id: "university_computer_graphics_en:_index"
-series_part: 36
-document_version: "0.1.16"
+series_part: 48
+document_version: "0.1.17"
 created: "2026-12-02"
-updated: "2026-12-02"
+updated: "2026-12-04"
 title: "Study path – Computer Graphics"
 author: "Stephan Kühn"
 document_type: "Study path"
@@ -63,6 +63,15 @@ Complete the available lessons in order. Record a calculation, experiment or ana
 
 ## Planned study path {#S2}
 
-Subsequent modules in the overview build on the introduction. Mathematical and subject foundations are expanded before algorithms and application profiles. The final project will combine an independent design, a baseline, reproducible tests, error analysis and a short report. The remaining unlinked modules and the project have not yet been written.
+Subsequent modules in the overview build on the introduction. Mathematical and subject foundations are expanded before algorithms and application profiles. The final project will combine an independent design, a baseline, reproducible tests, error analysis and a short report. The extensions below complement the existing project route.
 
 [Overview](20-Overview.md) · [Sources](60-Sources.md)
+
+## Additional elective and bridge profiles {#S3}
+
+Complete M10 before M11–M13; M11 before M12, and M5 and M11 before M13. M9 remains the project module; the extensions can optionally precede it.
+
+- [M10 – Numerical methods](30-M10-L01.md) · Bachelor–Master bridge
+- [M11 – GPU programming](30-M11-L01.md) · Master · Elective
+- [M12 – Modern graphics APIs](30-M12-L01.md) · Master · Elective
+- [M13 – Real-time light transport](30-M13-L01.md) · Master · Advanced study

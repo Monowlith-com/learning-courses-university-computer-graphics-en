@@ -2,9 +2,9 @@
 document_id: "university_computer_graphics_en:_index"
 series_id: "university_computer_graphics_en:_index"
 series_part: 2
-document_version: "0.1.8"
+document_version: "0.1.9"
 created: "2026-12-02"
-updated: "2026-12-02"
+updated: "2026-12-04"
 title: "Course overview – Computer Graphics"
 author: "Stephan Kühn"
 document_type: "Course overview"
@@ -25,7 +25,7 @@ license: "CC BY-NC-SA 4.0 International"
 
 ## Objectives, prerequisites and scope {#S1}
 
-This self-study course is intended for university-level learners. Basic algebra and elementary programming are helpful. The aim is to explain subject models, implement simple algorithms and evaluate results critically. This work in progress contains 33 lessons. The draft curriculum comprises 9 modules and 33 lesson positions. All planned lesson positions are drafted; final review remains pending.
+This self-study course is intended for university-level learners. Basic algebra and elementary programming are helpful. The aim is to explain subject models, implement simple algorithms and evaluate results critically. The course comprises 13 modules and 45 lessons; the extensions are undergoing final review.
 
 ## Available lessons {#S2}
 
@@ -88,6 +88,38 @@ This self-study course is intended for university-level learners. Basic algebra 
 - [M9-L2 – Inverse and differentiable graphics](30-M09-L02.md)
 - [M9-L3 – Independent renderer project: design and implementation](30-M09-L03.md)
 - [M9-L4 – Validation, profiling, report and reproducibility](30-M09-L04.md)
+
+### M10 – Numerical methods
+
+**Level:** Bachelor–Master bridge
+
+- [M10-L1 – Numerical stability](30-M10-L01.md)
+- [M10-L2 – Linear systems](30-M10-L02.md)
+- [M10-L3 – Discrete differential operators](30-M10-L03.md)
+
+### M11 – GPU programming
+
+**Level:** Master · Elective
+
+- [M11-L1 – Parallel execution models](30-M11-L01.md)
+- [M11-L2 – Memory hierarchy](30-M11-L02.md)
+- [M11-L3 – Compute shaders](30-M11-L03.md)
+
+### M12 – Modern graphics APIs
+
+**Level:** Master · Elective
+
+- [M12-L1 – Vulkan resources](30-M12-L01.md)
+- [M12-L2 – Synchronisation](30-M12-L02.md)
+- [M12-L3 – Pipeline profiling](30-M12-L03.md)
+
+### M13 – Real-time light transport
+
+**Level:** Master · Advanced study
+
+- [M13-L1 – Hardware ray tracing](30-M13-L01.md)
+- [M13-L2 – Temporal reconstruction](30-M13-L02.md)
+- [M13-L3 – Variance reduction](30-M13-L03.md)
 
 ## Study path and references {#S4}
 
